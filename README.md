@@ -5,7 +5,7 @@
   </a>
 </p>
 
-Claude has no rank. There is no position 3 to watch, no results page to scrape, and the same question can return a different shortlist an hour later. What can be measured is the answer itself: whether a brand is named, whether its URL is cited, and which competitors share the paragraph. That is the job of the [best claude seo tracking tools](https://aiclicks.io/blog/best-claude-seo-tracking-tools), and it is closer to log analysis than to classic rank checking.
+Claude has no rank. There is no position 3 to watch, no results page to scrape, and the same question can return a different shortlist an hour later. What can be measured is the answer itself: whether a brand is named, whether its URL is cited, and which competitors share the paragraph. That is the job of the [best claude seo tracking tools](https://aiclicks.io/), and it is closer to log analysis than to classic rank checking.
 
 This repo takes that literally. It has two halves. The first is a dataset of eight trackers in [tools.yaml](tools.yaml), rendered into the table below by [render_table.py](render_table.py), with the engine count and the cost per prompt computed instead of typed. The second is working code. A Python tracker in [tracker/](tracker/) sends your own prompts to the Claude Messages API with the web search tool switched on and logs every answer. A Java class in [java/](java/) reads that log and reports mention rate, citation rate and share of voice per surface. If you are comparing [seo tracking software](https://aiclicks.io/trackers/claude-ai-tracker) for Claude, running these on a few dozen prompts is a fair way to test any vendor's numbers before paying.
 
