@@ -1,5 +1,6 @@
-# One entry per tool. Prices are the entry plan as listed in November 2026, in the vendor's own currency.
-# claude: Claude is a named engine on the entry plan. ai_overviews: Google AI Overviews is a named engine.
+# One entry per tool. Prices are the entry plan as listed on 30 December, heading into 2027, in the vendor's own currency.
+# entry_price is null when the vendor only quotes on a call.
+# claude: Claude is included on the entry plan. claude_note says how to get it when it is not. ai_overviews: Google AI Overviews is a named engine.
 # engines: every engine the vendor names for its product (used for the computed count).
 # prompts: tracked prompts on the entry plan, or null when the vendor does not state it.
 - name: AIclicks
@@ -16,25 +17,25 @@
 - name: XSeek
   url: https://www.xseek.io/en
   currency: "$"
-  entry_price: 99.99
-  entry_plan: Visibility
-  prompts: 10
-  claude: true
-  ai_overviews: false
-  engines: [Claude, ChatGPT, Meta AI, Gemini, DeepSeek, Llama, Cohere, Perplexity, xAI]
-  trial: Not stated
-  best_for: Real time alerts and page level Claude citations
-- name: LPagery Claude AI Rank Tracker
-  url: https://lpagery.io/
-  currency: "$"
-  entry_price: 59
-  entry_plan: Starter
+  entry_price: null
+  entry_plan: priced on a call
   prompts: null
   claude: true
+  ai_overviews: true
+  engines: [Claude, ChatGPT, Perplexity, Google AI Overviews, Gemini, Copilot, Grok, DeepSeek]
+  trial: Demo only
+  best_for: Real time alerts and page level Claude citations
+- name: LPagery AI Rank Tracker
+  url: https://lpagery.io/ai-rank-tracker/
+  currency: "$"
+  entry_price: 49
+  entry_plan: Starter
+  prompts: null
+  claude: false
   ai_overviews: false
-  engines: [Claude, ChatGPT, Gemini]
-  trial: 7 days
-  best_for: Small brands that want simple weekly reports and local prompt variants
+  engines: [ChatGPT, Gemini, Perplexity, Copilot, Google AI Mode]
+  trial: Not stated
+  best_for: Small brands that can live without Claude and want simple weekly reports and local prompt variants
 - name: LLMrefs
   url: https://llmrefs.com/
   currency: "$"
@@ -42,31 +43,33 @@
   entry_plan: Pro
   prompts: 500
   claude: true
-  ai_overviews: false
-  engines: [Claude, ChatGPT, Gemini, Copilot, DeepSeek, Perplexity, xAI, Meta AI]
-  trial: Free plan, 1 keyword
+  ai_overviews: true
+  engines: [Claude, ChatGPT, Gemini, Google AI Overviews, Google AI Mode, Copilot, DeepSeek, Perplexity, Grok, Meta AI]
+  trial: 7 days, plus a free account
   best_for: One blended visibility score across many engines, with CSV export
 - name: Orchly
-  url: http://orchly.ai/
+  url: https://orchly.ai/
   currency: "$"
   entry_price: 49
   entry_plan: Essential
-  prompts: null
-  claude: true
+  prompts: 25
+  claude: false
+  claude_note: Paid add on
   ai_overviews: true
-  engines: [Claude, ChatGPT, Gemini, Google AI Overviews, Perplexity, Copilot]
-  trial: Not stated
+  engines: [Claude, ChatGPT, Gemini, Google AI Overviews, Google AI Mode, Perplexity, Grok]
+  trial: 7 days
   best_for: Multi site teams that want AI citations next to backlink and rank data
 - name: Rankability
   url: https://www.rankability.com/
   currency: "$"
-  entry_price: 199
-  entry_plan: Core
-  prompts: null
-  claude: true
+  entry_price: 97
+  entry_plan: Starter
+  prompts: 100
+  claude: false
+  claude_note: Enterprise only
   ai_overviews: true
-  engines: [Claude, ChatGPT, Perplexity, Google AI Overviews, Google AI Mode, xAI, Brave Search, DeepSeek]
-  trial: Not stated
+  engines: [Claude, ChatGPT, Google AI Mode, Google AI Overviews, Gemini, Perplexity, Copilot, DeepSeek, Meta AI, Grok, Brave Search, Exa]
+  trial: 7 days
   best_for: Agencies that need white label reports and citation pattern analysis
 - name: AI Rank Lab
   url: https://www.airanklab.com/
@@ -75,18 +78,18 @@
   entry_plan: Starter
   prompts: null
   claude: true
-  ai_overviews: false
-  engines: [Claude, ChatGPT, Gemini, Perplexity]
-  trial: Free plan
-  best_for: Startups that want a free way in before paying
+  ai_overviews: true
+  engines: [Claude, ChatGPT, Gemini, Perplexity, Google AI Overviews, Google AI Mode]
+  trial: 3 days for $5
+  best_for: Startups that want a cheap first look before paying
 - name: Keyword.com
-  url: http://keyword.com/
+  url: https://keyword.com/
   currency: "$"
-  entry_price: 24.5
-  entry_plan: 50 credits
+  entry_price: 9.8
+  entry_plan: AI Visibility with 100 credits
   prompts: null
   claude: true
   ai_overviews: true
-  engines: [Claude, ChatGPT, Gemini, Google AI Overviews, Perplexity, DeepSeek, Copilot]
-  trial: 14 days
+  engines: [Claude, ChatGPT, Gemini, Google AI Overviews, Google AI Mode, Perplexity, DeepSeek, Copilot]
+  trial: Yes, no card
   best_for: Classic SERP rank tracking teams adding AI surfaces, with API and Looker Studio

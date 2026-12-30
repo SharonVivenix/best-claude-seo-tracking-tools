@@ -30,16 +30,22 @@ def money(currency: str, value: float) -> str:
 
 
 def per_prompt(t: dict) -> str:
-    if not t.get("prompts"):
+    if not t.get("prompts") or t["entry_price"] is None:
         return "Not stated"
     return money(t["currency"], round(t["entry_price"] / t["prompts"], 2)) + "/prompt"
+
+
+def price_cell(t: dict) -> str:
+    if t["entry_price"] is None:
+        return f"Quote only, {t['entry_plan']}"
+    return f"{money(t['currency'], t['entry_price'])}/mo, {t['entry_plan']}"
 
 
 def row(t: dict) -> list[str]:
     return [
         f"[{t['name']}]({t['url']})",
-        f"{money(t['currency'], t['entry_price'])}/mo, {t['entry_plan']}",
-        "Yes" if t["claude"] else "No",
+        price_cell(t),
+        "Yes" if t["claude"] else t.get("claude_note", "No"),
         "Yes" if t["ai_overviews"] else "Not named",
         str(len(t["engines"])),
         per_prompt(t),
@@ -72,7 +78,7 @@ def main() -> int:
     if args.need_aio:
         shown = [t for t in shown if t["ai_overviews"]]
     if args.budget is not None:
-        shown = [t for t in shown if t["entry_price"] <= args.budget]
+        shown = [t for t in shown if t["entry_price"] is not None and t["entry_price"] <= args.budget]
     # Filters only change what is printed. --write and --check always use the full list.
     table = build_table(tools if (args.write or args.check) else shown)
 

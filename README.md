@@ -42,22 +42,22 @@ A mention without a citation means Claude knows the name but did not send anyone
 
 ## Comparison
 
-The table covers the Claude and Google AI Overviews columns that decide most purchases. Entry prices are the plan each vendor lists first, collected in November 2026, in the currency the vendor publishes. Confirm on the vendor's own page before buying.
+The table covers the Claude and Google AI Overviews columns that decide most purchases. Entry prices are the plan each vendor lists first, rechecked on 30 December, heading into 2027, in the currency the vendor publishes. Confirm on the vendor's own page before buying.
 
 <!-- TABLE:START -->
 | Tool | Entry price | Claude | AI Overviews | Engines named | Per prompt | Trial | Best for |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [AIclicks](https://aiclicks.io/trackers/claude-ai-tracker) | $59/mo, Starter | Yes | Yes | 9 | $1.97/prompt | 3 days | Teams that want citations by URL plus a fix list and GA4 referral data |
-| [XSeek](https://www.xseek.io/en) | $99.99/mo, Visibility | Yes | Not named | 9 | $10/prompt | Not stated | Real time alerts and page level Claude citations |
-| [LPagery Claude AI Rank Tracker](https://lpagery.io/) | $59/mo, Starter | Yes | Not named | 3 | Not stated | 7 days | Small brands that want simple weekly reports and local prompt variants |
-| [LLMrefs](https://llmrefs.com/) | $79/mo, Pro | Yes | Not named | 8 | $0.16/prompt | Free plan, 1 keyword | One blended visibility score across many engines, with CSV export |
-| [Orchly](http://orchly.ai/) | $49/mo, Essential | Yes | Yes | 6 | Not stated | Not stated | Multi site teams that want AI citations next to backlink and rank data |
-| [Rankability](https://www.rankability.com/) | $199/mo, Core | Yes | Yes | 8 | Not stated | Not stated | Agencies that need white label reports and citation pattern analysis |
-| [AI Rank Lab](https://www.airanklab.com/) | $69/mo, Starter | Yes | Not named | 4 | Not stated | Free plan | Startups that want a free way in before paying |
-| [Keyword.com](http://keyword.com/) | $24.50/mo, 50 credits | Yes | Yes | 7 | Not stated | 14 days | Classic SERP rank tracking teams adding AI surfaces, with API and Looker Studio |
+| [XSeek](https://www.xseek.io/en) | Quote only, priced on a call | Yes | Yes | 8 | Not stated | Demo only | Real time alerts and page level Claude citations |
+| [LPagery AI Rank Tracker](https://lpagery.io/ai-rank-tracker/) | $49/mo, Starter | No | Not named | 5 | Not stated | Not stated | Small brands that can live without Claude and want simple weekly reports and local prompt variants |
+| [LLMrefs](https://llmrefs.com/) | $79/mo, Pro | Yes | Yes | 10 | $0.16/prompt | 7 days, plus a free account | One blended visibility score across many engines, with CSV export |
+| [Orchly](https://orchly.ai/) | $49/mo, Essential | Paid add on | Yes | 7 | $1.96/prompt | 7 days | Multi site teams that want AI citations next to backlink and rank data |
+| [Rankability](https://www.rankability.com/) | $97/mo, Starter | Enterprise only | Yes | 12 | $0.97/prompt | 7 days | Agencies that need white label reports and citation pattern analysis |
+| [AI Rank Lab](https://www.airanklab.com/) | $69/mo, Starter | Yes | Yes | 6 | Not stated | 3 days for $5 | Startups that want a cheap first look before paying |
+| [Keyword.com](https://keyword.com/) | $9.80/mo, AI Visibility with 100 credits | Yes | Yes | 8 | Not stated | Yes, no card | Classic SERP rank tracking teams adding AI surfaces, with API and Looker Studio |
 <!-- TABLE:END -->
 
-Reading it takes three steps. Every tool names Claude on its entry plan, so Claude coverage alone does not separate them. Only four name AI Overviews, which matters if the goal is one tool for both surfaces. And five of the eight do not publish a prompt limit on the entry plan, so a cost per prompt cannot be worked out without asking sales.
+Reading it takes three steps. Only five of the eight include Claude at the entry level, so that column comes first. Orchly sells Claude as a paid add on, Rankability keeps it on Enterprise, and LPagery no longer names it for its rank tracker. Seven name AI Overviews, which matters if the goal is one tool for both surfaces. And four of the eight do not publish a fixed prompt limit or price on the entry plan, so a cost per prompt cannot be worked out from the page.
 
 To filter the same dataset from the command line:
 
@@ -72,13 +72,13 @@ python render_table.py --check         # exits 1 if the README table drifted fro
 
 Most teams need one tracker and one habit, not all eight.
 
-**A small team that wants the cheapest way to start** should look at the free or low entry plans first. AI Rank Lab has a free plan and LLMrefs has a free plan limited to one keyword. Both are enough to find out whether Claude mentions the brand at all.
+**A small team that wants the cheapest way to start** should look at the free or low entry plans first. LLMrefs has a free account and a 7 day trial, and AI Rank Lab opens a 3 day trial for $5. Both are enough to find out whether Claude mentions the brand at all.
 
 **An in house SEO team that already pays for a classic rank tracker** should try the AI add on from that vendor before buying a second platform. Keyword.com is the example here, with the lowest entry price in the table and API and Looker Studio support. The trade off is that its AI diagnostics are shallower than a dedicated tracker.
 
-**An agency** needs white label reports and many sites under one login. Rankability and AI Rank Lab list white label reporting, and Orchly targets multi site setups.
+**An agency** needs white label reports and many sites under one login. AI Rank Lab lists white label reports and includes Claude. Rankability and Orchly also serve agencies, though Claude costs extra on both.
 
-**A team that wants a fix list as well as a score** should favour the tools that attach recommendations to each gap. AIclicks lists recommendations and XSeek ships a content studio. On the entry plans the gap is large, since XSeek works out at about $10 per prompt against $1.97 for AIclicks.
+**A team that wants a fix list as well as a score** should favour the tools that attach recommendations to each gap. AIclicks lists recommendations and XSeek ships a content studio. XSeek now sets its price on a call, so ask for a figure per prompt and compare it with the $1.97 that AIclicks works out at.
 
 Two questions settle most close calls. Does the entry plan include the engines you actually care about, or only the first few? And can you export the raw answers, so that a number on a dashboard can be checked against the text that produced it?
 
